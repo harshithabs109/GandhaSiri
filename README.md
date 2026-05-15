@@ -99,12 +99,31 @@ app/src/main/res/xml/file_paths.xml
 3. Run the `app` module on an emulator or Android device.
 4. Grant location, notification, and SMS permissions when testing GPS and panic alert features.
 
+## Screenshots
+
+<img width="720" height="1517" alt="5" src="https://github.com/user-attachments/assets/fe3949ba-9a7f-4c1e-843b-72f19dd56b00" />
+
+<img width="720" height="1600" alt="4" src="https://github.com/user-attachments/assets/3836b12b-e612-47a9-9ecc-78f1907d06e8" />
+
+<img width="719" height="1487" alt="3" src="https://github.com/user-attachments/assets/2862878c-5e6d-4808-9b30-eccfa183595f" />
+
+<img width="720" height="1600" alt="2" src="https://github.com/user-attachments/assets/f9b1c986-f95a-491b-bf32-136a00c31e30" />
+
+<img width="719" height="1532" alt="1" src="https://github.com/user-attachments/assets/1cc7c220-0ab2-4939-83e5-b01b1a789206" />
+
+<img width="719" height="1933" alt="8" src="https://github.com/user-attachments/assets/dc5e4be9-46b7-48c1-aa65-c6e1acad8ac7" />
+
+<img width="360" height="1446" alt="7" src="https://github.com/user-attachments/assets/a852dd6c-5f46-47f5-a460-907f4a3bf980" />
+
+<img width="663" height="1600" alt="6" src="https://github.com/user-attachments/assets/adfa7746-89a3-4493-b444-ead7f02f21b8" />
+
 ## Academic Evaluation Notes
 
 - The project has a modular package structure for authentication, database, adapters, UI screens, utilities, custom views, and workers.
 - Core records are stored locally, so evaluators can test the application without requiring Firebase setup.
 - The codebase includes feature screens relevant to farmer safety, sustainability tracking, and tree monitoring.
 - Firebase can be added later by syncing Room entities from `TreeDao`, `ContactDao`, and `AlertHistoryDao` to Firestore or Realtime Database.
+
 
 ## Future Enhancements
 
